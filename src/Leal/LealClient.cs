@@ -15,7 +15,7 @@ public partial class LealClient : ILealClient
                 { "X-Fern-Language", "C#" },
                 { "X-Fern-SDK-Name", "Leal" },
                 { "X-Fern-SDK-Version", global::Leal.Version.Current },
-                { "User-Agent", "Leal/0.0.21" },
+                { "User-Agent", "Leal/0.0.22" },
             }
         );
         foreach (var header in platformHeaders)

@@ -6,9 +6,9 @@
     "namespace": "Leal",
     "client-class-name": "LealClient"
   },
-  "originGitCommit": "10fd59114c0286b67cc90b1b74cabfd92bcf45bf",
+  "originGitCommit": "4e978131dc7538a2e8e49abe77e37590d48a8fe1",
   "originGitCommitIsDirty": false,
   "invokedBy": "ci",
   "ciProvider": "github",
-  "sdkVersion": "0.0.21"
+  "sdkVersion": "0.0.22"
 }
