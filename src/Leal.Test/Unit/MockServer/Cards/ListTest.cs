@@ -39,6 +39,7 @@ public class ListTest : BaseMockServerTest
                 "id": 1,
                 "initial_stamps": 1,
                 "name": "name",
+                "pass_language": "pass_language",
                 "qr_style": "qr_style",
                 "referee_stamps": 1.1,
                 "referrals_enabled": true,

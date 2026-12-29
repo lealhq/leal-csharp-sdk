@@ -66,6 +66,12 @@ public record CreateCardsRequestCard : IJsonOnDeserialized
     public required string Name { get; set; }
 
     /// <summary>
+    /// Language of the wording Leal puts on wallet passes. Send null for the default, English. Changing it refreshes installed passes without notifying customers
+    /// </summary>
+    [JsonPropertyName("pass_language")]
+    public CreateCardsRequestCardPassLanguage? PassLanguage { get; set; }
+
+    /// <summary>
     /// What the wallet pass QR holds. Defaults to 'link' for new cards
     /// </summary>
     [JsonPropertyName("qr_style")]

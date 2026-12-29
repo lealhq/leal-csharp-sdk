@@ -93,6 +93,12 @@ public record UpdateCardsResponse : IJsonOnDeserialized
     public required string Name { get; set; }
 
     /// <summary>
+    /// Language of the wording Leal puts on wallet passes ('Stamps', 'Next reward' and so on): 'en', 'de', 'es', 'fr', 'it', 'ja' or 'pt'. Null means English. Text you supply (header, fields, rewards) is never translated
+    /// </summary>
+    [JsonPropertyName("pass_language")]
+    public required string PassLanguage { get; set; }
+
+    /// <summary>
     /// What the wallet pass QR holds: 'link' (the customer's invite link with the card code after the #, readable by the Leal scanner and by `search`) or 'code' (the bare card code). Cards created before referrals use 'code'
     /// </summary>
     [JsonPropertyName("qr_style")]
