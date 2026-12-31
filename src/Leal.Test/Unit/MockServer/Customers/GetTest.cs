@@ -27,6 +27,7 @@ public class GetTest : BaseMockServerTest
               "first_name": "first_name",
               "id": 1,
               "last_name": "last_name",
+              "locked": true,
               "metadata": {
                 "key": "value"
               },

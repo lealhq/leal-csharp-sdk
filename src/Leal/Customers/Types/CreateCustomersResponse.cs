@@ -66,6 +66,12 @@ public record CreateCustomersResponse : IJsonOnDeserialized
     public required string LastName { get; set; }
 
     /// <summary>
+    /// True when this customer joined after the store's Free plan was full. Only the first name is returned until the store upgrades; stamping and redeeming work as normal
+    /// </summary>
+    [JsonPropertyName("locked")]
+    public required bool Locked { get; set; }
+
+    /// <summary>
     /// Free form per customer data
     /// </summary>
     [JsonPropertyName("metadata")]
